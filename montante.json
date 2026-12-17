@@ -1,22 +1,22 @@
 [
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_C8cQz2N44CPfll6PsEcndgoXUwHspnk_rXIt_CdGw&s",
-    "name1": "Al Feiha",
-    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq-hK0vYj7ONaebzwmcsLSSMwDZEQxq6uw4WQhol9b2g&s=10",
-    "name2": "Al Nassr",
-    "champ": "Arabie Saoudite",
-    "heure": "16H00",
-    "date": "16/12/2026",
-    "pro": "Total: (+2)"
+    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfTmFcFqD1WfgwPQIlj-Y1kqzbIsKe4dDyacGtBJUjQ&s=10",
+    "name1": "Panathinaikos",
+    "photo2": "https://assets.football-logos.cc/logos/england/256x256/brighton.5da206a0.png",
+    "name2": "Brighton",
+    "champ": "Ligue Conférence de l'UEFA",
+    "heure": "20H00",
+    "date": "17/12/2026",
+    "pro": "Total: (+1.5)"
   },
    {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-_0aZ9kktXNGd_7icIcO-QVJM12uJmVqjbk8oCiUchQ&s=10",
-    "name1": "Al Fateh Al Ahsa",
-    "photo2": "https://r2.thesportsdb.com/images/media/team/badge/vv44v01755192851.png",
-    "name2": "Al Kholood",
-    "champ": "Arabie Saoudite",
-    "heure": "14H30",
-    "date": "16/12/2026",
+    "photo1": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
+    "name1": "Ajax",
+    "photo2": "https://assets.football-logos.cc/logos/spain/256x256/getafe.edd42c3d.png",
+    "name2": "Getafe",
+    "champ": "Ligue Conférence de l'UEFA",
+    "heure": "20H00",
+    "date": "17/12/2026",
     "pro": "Total: (+2)"
   }
 ]
