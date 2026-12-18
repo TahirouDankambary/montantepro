@@ -1,22 +1,12 @@
 [
   {
-    "photo1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfTmFcFqD1WfgwPQIlj-Y1kqzbIsKe4dDyacGtBJUjQ&s=10",
-    "name1": "Panathinaikos",
-    "photo2": "https://assets.football-logos.cc/logos/england/256x256/brighton.5da206a0.png",
-    "name2": "Brighton",
-    "champ": "Ligue Conférence de l'UEFA",
-    "heure": "20H00",
-    "date": "17/12/2026",
-    "pro": "Total: (+1.5)"
-  },
-   {
-    "photo1": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Logo_AFC_Ajax_%281928-1991%2C_2025-%29.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
-    "name1": "Ajax",
-    "photo2": "https://assets.football-logos.cc/logos/spain/256x256/getafe.edd42c3d.png",
-    "name2": "Getafe",
-    "champ": "Ligue Conférence de l'UEFA",
-    "heure": "20H00",
-    "date": "17/12/2026",
-    "pro": "Total: (+2)"
+    "photo1": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg/1280px-FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "name1": "Bayern Munich",
+    "photo2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqF6fk8JmG1nGRqNjuxgpGfZzTczhxGuLvvpp8otEJyQ&s=10",
+    "name2": "Werder Bremen",
+    "champ": "Allemagne. Bundesliga",
+    "heure": "19H30",
+    "date": "18/12/2026",
+    "pro": "Total 2: (+0.5)"
   }
 ]
